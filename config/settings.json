@@ -1,0 +1,6 @@
+{
+  "application": "Ollama Windows Portable",
+  "version": "v3.7.1",
+  "platform": "Windows x64",
+  "autoBackup": true
+}
